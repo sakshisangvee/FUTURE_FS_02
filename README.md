@@ -1,10 +1,9 @@
-# Faculty Radar CRM - Mini CRM System
+# CLIENT-LEAD-MANAGEMENT - Mini CRM System
 
 A full-stack business lead management system built with Node.js, Express, MongoDB, and React.
 
 ## 🚀 Project Overview
-
-Faculty Radar CRM is a comprehensive lead management dashboard designed for businesses to:
+ CRM is a comprehensive lead management dashboard designed for businesses to:
 - Track and manage sales leads
 - Monitor lead status throughout the sales pipeline
 - Store detailed lead information

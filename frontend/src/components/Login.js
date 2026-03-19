@@ -32,7 +32,7 @@ export const Login = () => {
   return (
     <div className="auth-container">
       <div className="auth-box">
-        <h1>Faculty Radar CRM</h1>
+        <h1>CLIENT-LEAD-MANAGEMENT</h1>
         <h2>Login</h2>
         {error && <div className="error-message">{error}</div>}
         <form onSubmit={handleSubmit}>

@@ -1,10 +1,10 @@
 @echo off
-REM Faculty Radar CRM - Windows Setup Script
+REM CLIENT-LEAD-MANAGEMENT - Windows Setup Script
 REM This script automates the initial setup for Windows users
 
 echo.
 echo ========================================
-echo Faculty Radar CRM - Windows Setup
+echo CLIENT-LEAD-MANAGEMENT - Windows Setup
 echo ========================================
 echo.
 

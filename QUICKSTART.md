@@ -1,4 +1,4 @@
-# 🚀 Quick Start Guide - Faculty Radar CRM
+# 🚀 Quick Start Guide - CLIENT-LEAD-MANAGEMENT
 
 ## Installation Steps
 

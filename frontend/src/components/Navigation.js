@@ -16,7 +16,7 @@ export const Navigation = () => {
     <nav className="navbar">
       <div className="navbar-container">
         <Link to="/dashboard" className="navbar-brand">
-          📊 Faculty Radar CRM
+          📊 CLIENT-LEAD-MANAGEMENT
         </Link>
         <div className="navbar-menu">
           {user && (

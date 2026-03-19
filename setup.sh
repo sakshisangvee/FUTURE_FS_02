@@ -1,9 +1,9 @@
 #!/bin/bash
-# Faculty Radar CRM - Mac/Linux Setup Script
+# CLIENT-LEAD-MANAGEMENT - Mac/Linux Setup Script
 
 echo ""
 echo "========================================"
-echo "Faculty Radar CRM - Setup Script"
+echo "CLIENT-LEAD-MANAGEMENT - Setup Script"
 echo "========================================"
 echo ""
 

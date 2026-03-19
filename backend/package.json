@@ -1,5 +1,5 @@
 {
-  "name": "faculty-radar-crm-backend",
+  "name": "client-lead-management-backend",
   "version": "1.0.0",
   "description": "Mini CRM backend for managing leads",
   "main": "server.js",
