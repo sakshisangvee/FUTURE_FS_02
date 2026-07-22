@@ -1,8 +1,7 @@
 # CLIENT-LEAD-MANAGEMENT - Complete Project Summary
 
 ## ✅ Project Complete!
-
-Your full-stack Mini CRM system.
+full-stack Mini CRM system.
 
 ## 📦 What's Included
 
